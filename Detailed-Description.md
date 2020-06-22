@@ -22,8 +22,8 @@ To add an sentence to NGram:
 
 For example,
 
-	string[] text1 = {"ali", "topu", "at", "mehmet", "ayşe", "gitti"};
-	string[] text2 = {"ali", "top", "at", "ayşe", "gitti"};
+	string[] text1 = {"jack", "read", "books", "john", "mary", "went"};
+	string[] text2 = {"jack", "read", "books", "mary", "went"};
 	nGram = new NGram<String>(2);
 	nGram.AddNGramSentence(text1);
 	nGram.AddNGramSentence(text2);
@@ -60,11 +60,11 @@ To find the probability of an NGram:
 
 For example, to find the bigram probability:
 
-	a.GetProbability("ali", "topu")
+	a.GetProbability("jack", "reads")
 
 To find the trigram probability:
 
-	a.GetProbability("ali", "topu", "at")
+	a.GetProbability("jack", "reads", "books")
 
 ## Saving NGram
     
